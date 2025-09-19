@@ -1,0 +1,13 @@
+@import 'tailwindcss';
+@plugin '@tailwindcss/forms';
+@plugin '@tailwindcss/typography';
+@plugin "daisyui" {
+	themes:
+		forest --default,
+		forest --prefersdark;
+	root: ':root';
+	include:;
+	exclude:;
+	prefix:;
+	logs: true;
+}
